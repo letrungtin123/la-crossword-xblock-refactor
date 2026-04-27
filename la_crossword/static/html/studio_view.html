@@ -1,0 +1,47 @@
+<div class="crossword-studio-wrapper" style="padding: 20px; font-family: sans-serif;">
+    <h3 style="font-size: 1.2rem; font-weight: bold; margin-bottom: 20px;">Trình Thiết Kế Đố Vui Ô Chữ</h3>
+
+    <div style="display: flex; gap: 20px;">
+        <!-- Left: Form Input -->
+        <div style="flex: 1; border-right: 1px solid #ccc; padding-right: 20px;">
+            <div style="margin-bottom: 15px;">
+                <label style="display: block; font-weight: bold; margin-bottom: 5px;">Tên bài tập</label>
+                <input type="text" id="crossword-display-name" value="{self.display_name}" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+            </div>
+
+            <div style="margin-bottom: 15px;">
+                <label style="display: block; font-weight: bold; margin-bottom: 5px;">Cột chữ khóa dọc (Từ Khóa Chính)</label>
+                <input type="number" id="crossword-keyword-col" min="0" value="0" style="padding: 8px; border: 1px solid #ccc; border-radius: 4px; width: 100px;">
+                <small style="color: #666; display: block; margin-top: 5px;">Chỉ số cột (Ví dụ: 2) sẽ được hiển thị màu highlight chữ dòng dọc.</small>
+            </div>
+
+            <hr style="margin: 20px 0;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                <h4 style="font-weight: bold; margin: 0;">Danh sách Câu Hỏi (Hàng Ngang)</h4>
+                <button type="button" id="btn-add-word" style="background: #28a745; color: white; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer;">+ Thêm hàng</button>
+            </div>
+
+            <div id="word-list-container" style="display: flex; flex-direction: column; gap: 15px;">
+                <!-- JS sẽ render form vào đây -->
+            </div>
+        </div>
+
+        <!-- Right: Live Preview -->
+        <div style="flex: 1; padding-left: 10px;">
+            <h4 style="font-weight: bold; margin-bottom: 15px; text-align: center;">Xem trước Ma trận lưới</h4>
+            
+            <div id="live-preview-grid" style="display: flex; flex-direction: column; align-items: center; background: #f8f9fa; padding: 20px; border-radius: 8px; border: 1px dashed #ccc; min-height: 200px; overflow-x: auto;">
+                <!-- JS sẽ render ma trận ô vuông vào đây -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Data Bridge -->
+    <div id="crossword-data-bridge" data-raw='{data_json}' style="display: none;"></div>
+    <div id="crossword-error-message" style="color: red; padding: 10px; border: 1px solid red; background: #fff1f0; margin: 15px 0; display: none;"></div>
+
+    <div style="display: flex; gap: 10px; margin-top: 20px; padding-top: 15px; border-top: 1px solid #eee;">
+        <button class="save-button" style="padding: 10px 20px; background-color: #0075b4; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">Lưu lại thiết kế</button>
+        <button class="cancel-button" style="padding: 10px 20px; background-color: #f5f5f5; color: #333; border: 1px solid #ccc; border-radius: 4px; cursor: pointer;">Hủy bỏ</button>
+    </div>
+</div>

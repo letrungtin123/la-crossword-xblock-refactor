@@ -1,0 +1,2 @@
+[xblock.v1]
+la_crossword = la_crossword.la_crossword:CrosswordXBlock

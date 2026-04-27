@@ -1,0 +1,11 @@
+setup.py
+la_crossword/__init__.py
+la_crossword/la_crossword.py
+la_crossword/static/html/studio_view.html
+la_crossword/static/js/studio_view.js
+la_crossword_xblock.egg-info/PKG-INFO
+la_crossword_xblock.egg-info/SOURCES.txt
+la_crossword_xblock.egg-info/dependency_links.txt
+la_crossword_xblock.egg-info/entry_points.txt
+la_crossword_xblock.egg-info/requires.txt
+la_crossword_xblock.egg-info/top_level.txt

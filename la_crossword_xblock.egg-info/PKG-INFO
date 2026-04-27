@@ -1,0 +1,5 @@
+Metadata-Version: 2.1
+Name: la-crossword-xblock
+Version: 0.1.0
+Summary: A highly secure Crossword puzzle XBlock for Open edX that integrates with React frontends.
+Requires-Dist: XBlock
