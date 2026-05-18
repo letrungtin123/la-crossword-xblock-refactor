@@ -103,6 +103,7 @@ class CrosswordXBlock(XBlock):
             safe_word = {}
             safe_word["id"] = word.get("id")
             safe_word["clue"] = word.get("clue")
+            safe_word["hint"] = word.get("hint", "")
             safe_word["row"] = word.get("row")
             safe_word["col"] = word.get("col")
             safe_word["direction"] = word.get("direction")
